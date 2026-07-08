@@ -1,0 +1,26 @@
+# Local orchestration scaffold. Dockerfiles to be added per app when needed.
+services:
+  api:
+    build: ./api
+    ports:
+      - "8080:8080"
+    env_file:
+      - ./api/.env
+    volumes:
+      - ./api:/app
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8080 --reload
+
+  web:
+    build: ./web
+    ports:
+      - "3000:3000"
+    env_file:
+      - ./web/.env.local
+    depends_on:
+      - api
+    command: npm run dev
+
+  # Vector store for document RAG (uncomment when the docs engine lands)
+  # qdrant:
+  #   image: qdrant/qdrant:latest
+  #   ports: ["6333:6333"]

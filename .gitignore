@@ -1,0 +1,37 @@
+# --- secrets / env ---
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# --- node / next ---
+node_modules/
+.next/
+out/
+.turbo/
+*.tsbuildinfo
+next-env.d.ts
+
+# --- python ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+
+# --- data / local db ---
+*.db
+*.db-shm
+*.db-wal
+/data/
+
+# --- os / editor ---
+.DS_Store
+.idea/
+.vscode/
+*.log
