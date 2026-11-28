@@ -70,3 +70,7 @@ Or from the repo root: `make dev`.
 
 See [`docs/CONCEPT.md`](docs/CONCEPT.md) for the product thinking and
 [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for the system design.
+
+## Licence
+
+Source available for viewing only — all rights reserved. See [LICENSE](LICENSE). For a demo or licensing enquiry, get in touch via GitHub.
